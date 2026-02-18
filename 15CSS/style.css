@@ -1,0 +1,35 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.cart1{
+    width: 400px;
+    height: 400x;
+    background: blue;
+}
+.cart2{
+    width: 40%;
+    height: 400x;
+    background: red;
+}
+.cart3{
+    width: 40rem;
+    height: 400x;
+    background: pink;
+}
+.cart4{
+    width: 40vh;
+    height: 400x;
+    background: rgb(212, 255, 0);
+}
+.cart5{
+    width: 40pc;
+    height: 400x;
+    background: rgb(0, 191, 255);
+}
+.cart6{
+    width: 40em;
+    height: 400x;
+    background: rgb(72, 0, 255);
+}
